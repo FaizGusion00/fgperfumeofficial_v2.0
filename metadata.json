@@ -1,0 +1,8 @@
+{
+  "name": "FGPerfume Malaysia — Luxury Fragrance",
+  "description": "Official luxury fragrance website for FGPerfume Malaysia under FG Universal Empire. Featuring signature scents Ice Nova and Royal Musc.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
